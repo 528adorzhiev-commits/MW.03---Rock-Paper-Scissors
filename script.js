@@ -1,4 +1,6 @@
+
 // Get username to use in site
+
 
 let playerName = prompt("what is your name?");
 
@@ -33,3 +35,9 @@ function playRound(playerChoice){
     document.getElementById('computerImg').src = "images/" + computerChoice + ".svg";   
 
 }
+
+
+
+
+
+
