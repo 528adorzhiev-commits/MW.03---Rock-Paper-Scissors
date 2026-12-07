@@ -132,7 +132,7 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    animation: fadeOut 0.8s ease 15.1s forwards;
+    animation: fadeOut 0.8s ease 10s forwards;
 }
 
 #loadingVideo {
