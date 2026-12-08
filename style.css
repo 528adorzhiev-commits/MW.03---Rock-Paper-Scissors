@@ -148,3 +148,12 @@ body {
         pointer-events: none;
     }
 }
+
+.minecraftground {
+    background-image: url(images/map.png);
+    background-size: cover; /* or contain, depending on your layout */
+    
+    /* This is the magic that unblurs the pixels: */
+    image-rendering: pixelated;       /* Chrome, Edge, and Opera */
+    image-rendering: crisp-edges;     /* Firefox and Safari */
+}
