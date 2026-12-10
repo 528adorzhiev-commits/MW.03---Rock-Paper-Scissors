@@ -17,6 +17,8 @@ document.getElementById('playerLabel').textContent = playerName;
 
 //Func play round
 function playRound(playerChoice){
+    
+    
     console.log('Player has picked: '+ playerChoice)
 
 
@@ -28,7 +30,6 @@ function playRound(playerChoice){
     } else {computerChoice = 'scissors';
     }
     console.log('Computer choice: ' + computerChoice)
-
 
 //Show choices as images on screen
     document.getElementById('playerImg').src = "images/" + playerChoice + ".svg";   
