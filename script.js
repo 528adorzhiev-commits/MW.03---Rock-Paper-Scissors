@@ -1,5 +1,6 @@
-
+let mineDepth = 0;
 // Get username to use in site
+
 
 
 let playerName = prompt("what is your name?");

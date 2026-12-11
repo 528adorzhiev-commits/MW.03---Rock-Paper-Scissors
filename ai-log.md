@@ -3,8 +3,8 @@
 ## Upgrade 1:
 
 **What I asked AI:**
-
-**What the new code does (in my own words):**
+How do I implement video into my website as a loading screen
+**What the new code does (in my own words):*It basically plays the video and then fades away*
 
 ## Upgrade 2:
 
