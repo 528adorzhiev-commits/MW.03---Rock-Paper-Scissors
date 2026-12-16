@@ -35,10 +35,52 @@ function playRound(playerChoice){
 //Show choices as images on screen
     document.getElementById('playerImg').src = "images/" + playerChoice + ".svg";   
     document.getElementById('computerImg').src = "images/" + computerChoice + ".svg";   
+    
+    let result = determineWinner(playerChoice.toLowerCase(), computerChoice);
+document.getElementById("roundResult").textContent = result;
 
+if (result === "You won!") playerWins++;
+if (result === "The computer won!") computerWins++;
+
+document.getElementById("playerScore").textContent = playerWins;
+document.getElementById("computerScore").textContent = computerWins;
+
+document.body.style.backgroundPositionY = (computerWins * 100 / 3) + "%";
+
+if (playerWins === 3 || computerWins === 3) {
+    document.getElementById("choiceButtons").classList.add("d-none");
+    document.getElementById("winBanner").classList.remove("d-none");
+}
 }
 
+const determineWinner = (playerChoice, computerChoice) => { if (playerChoice === computerChoice) {
+    return 'The game is a tie!';
+  }
 
+  if (playerChoice === 'rock') {
+    if (computerChoice === 'paper') {
+      return 'The computer won!';
+    } else {
+      return 'You won!';
+    }
+  }
+
+  if (playerChoice === 'paper') {
+    if (computerChoice === 'scissors') {
+      return 'The computer won!';
+    } else {
+      return 'You won!';
+    }
+  }
+
+  if (playerChoice === 'scissors') {
+    if (computerChoice === 'rock') {
+      return 'The computer won!';
+    } else {
+      return 'You won!';
+    }
+  }
+};
 
 
 

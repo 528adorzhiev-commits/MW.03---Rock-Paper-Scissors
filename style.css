@@ -159,11 +159,11 @@ body {
 }
 
 .minecraftground {
-    background-image: url(images/map.png);
-    background-size: cover; /* or contain, depending on your layout */
-    
-    /* This is the magic that unblurs the pixels: */
-    image-rendering: pixelated;       /* Chrome, Edge, and Opera */
-    image-rendering: crisp-edges;     /* Firefox and Safari */
+    background-image: url("images/mineshaft.png");
+    background-size: 100% auto;
+    background-repeat: no-repeat;
+    background-position: center 0%;
+    background-attachment: fixed;
+    image-rendering: pixelated;
+    transition: background-position 1s ease;
 }
-
