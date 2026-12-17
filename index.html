@@ -65,17 +65,11 @@
 
     <p class="round-result text-center my-4" id="roundResult">Pick rock, paper or scissors to start.</p>
 
-    <section class="row justify-content-center g-2 text-center" id="choiceButtons">
-      <div class="col-12 col-sm-4 col-md-3">
-        <button class="btn btn-choice w-100" id="rockBtn" onclick ="playRound('Rock')">Rock</button>
-      </div>
-      <div class="col-12 col-sm-4 col-md-3">
-        <button class="btn btn-choice w-100" id="paperBtn" onclick ="playRound('Paper')">Paper</button>
-      </div>
-      <div class="col-12 col-sm-4 col-md-3">
-        <button class="btn btn-choice w-100" id="scissorsBtn" onclick ="playRound('Scissors')">Scissors</button>
-      </div>
-    </section>
+<section class="hotbar" id="choiceButtons">
+  <button class="slot" onclick="playRound('Rock')"><img src="images/shield.png" alt="Rock"></button>
+  <button class="slot" onclick="playRound('Paper')"><img src="images/stone_axe.svg" alt="Paper"></button>
+  <button class="slot" onclick="playRound('Scissors')"><img src="images/diamond_sword.svg" alt="Scissors"></button>
+</section>
 
     <section class="win-banner text-center d-none" id="winBanner">
       <h2 id="winMessage">Series over!</h2>
