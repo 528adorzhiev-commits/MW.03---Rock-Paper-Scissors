@@ -175,7 +175,8 @@ body {
     height: calc(22px * var(--s));
     margin: 40px auto;
     background: url("images/hotbar.png") no-repeat;
-    background-size: 100% 100%;
+    background-size: calc(182px * var(--s)) calc(22px * var(--s));
+    background-position: right center;
     image-rendering: pixelated;
 }
 
