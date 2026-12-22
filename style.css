@@ -1,3 +1,14 @@
+@font-face {
+    font-family: "Minecraft";
+    src: url("fonts/MinecraftRegular-Bmg3.otf");
+    font-weight: normal;
+}
+@font-face {
+    font-family: "Minecraft";
+    src: url("fonts/MinecraftBold-nMK1.otf");
+    font-weight: bold;
+}
+
 :root {
   --main-color: #1a6fa8;
   --accent-color: #f2a900;
@@ -213,4 +224,40 @@ body {
     background-size: 100% 100%;
     image-rendering: pixelated;
     pointer-events: none;
+}
+
+.lives {
+    width: 120px;              /* 3 hearts x 40px */
+    height: 36px;
+    margin: 6px auto 0;
+    background: url("images/heart.png") repeat-x;
+    background-size: 40px 36px;
+    image-rendering: pixelated;
+    transition: width 0.3s;
+}
+
+.rules-img {
+    max-width: 100%;
+    height: auto;
+    image-rendering: pixelated;
+}
+
+/* planks as the header and nav background */
+.hero, .site-nav {
+    background: url("images/oak_planks.png");
+    background-size: 64px 64px;       /* 16px x 4 */
+    image-rendering: pixelated;
+}
+.hero { border-bottom: 4px solid #3b2a14; color: #fff; }
+
+/* sign board behind the round result text */
+.round-result {
+    background: url("images/sign.png") no-repeat;
+    background-size: 100% 100%;
+    image-rendering: pixelated;
+    color: #3b2a14;
+    padding: 18px 30px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
 }

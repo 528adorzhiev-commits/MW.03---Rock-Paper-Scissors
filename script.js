@@ -33,8 +33,8 @@ function playRound(playerChoice){
     console.log('Computer choice: ' + computerChoice)
 
 //Show choices as images on screen
-    document.getElementById('playerImg').src = "images/" + playerChoice + ".svg";   
-    document.getElementById('computerImg').src = "images/" + computerChoice + ".svg";   
+    document.getElementById('playerImg').src = "images/human_" + playerChoice.toLowerCase() + ".png";
+    document.getElementById('computerImg').src = "images/robot_" + computerChoice + ".png";  
     
     let result = determineWinner(playerChoice.toLowerCase(), computerChoice);
 document.getElementById("roundResult").textContent = result;
@@ -44,6 +44,8 @@ if (result === "The computer won!") computerWins++;
 
 document.getElementById("playerScore").textContent = playerWins;
 document.getElementById("computerScore").textContent = computerWins;
+document.getElementById("playerLives").style.width = (3 - computerWins) * 40 + "px";
+document.getElementById("computerLives").style.width = (3 - playerWins) * 40 + "px";
 
 document.body.style.backgroundPositionY = (computerWins * 100 / 3) + "%";
 

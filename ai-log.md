@@ -14,6 +14,6 @@ How do I implement video into my website as a loading screen
 
 ## Upgrade 3 (bonus):
 
-**What I asked AI:**
+**What I aske d AI:**
 
 **What the new code does (in my own words):**
